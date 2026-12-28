@@ -1,4 +1,4 @@
-# 🎓 Student Performance Prediction
+# 🎓 EduPredict-ML | Student Performance Prediction
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Random%20Forest-orange)
@@ -8,7 +8,7 @@
 
 ## 📌 Project Overview
 
-Student Performance Prediction is an End-to-End Data Science and Machine Learning desktop application developed using Python and Tkinter.
+**EduPredict-ML** is an End-to-End Data Science and Machine Learning desktop application developed using Python and Tkinter.
 
 The application integrates student datasets from two sources (`student-fra.csv` and `student-can.csv`) and provides a complete workflow for data preprocessing, statistical analysis, data visualization, and predictive modeling.
 
@@ -50,7 +50,7 @@ Calculate and compare eight statistical measures across pre- and post-processing
 
 ### 3. Data Visualization
 
-The application provides interactive visualizations to explore student performance and dataset characteristics:
+The application provides visualizations to explore student performance and dataset characteristics:
 
 - Correlation Heatmap.
 - Grade Distribution Histograms (`G1`, `G2`, `G3`).
@@ -72,10 +72,12 @@ Key components:
 
 **Machine Learning Approach:**
 
-- Algorithm: Random Forest Regressor.
-- Learning Type: Supervised Learning.
-- Problem Type: Regression.
-- Target Variable: `G3`.
+| Component | Description |
+|---|---|
+| Algorithm | Random Forest Regressor |
+| Learning Type | Supervised Learning |
+| Problem Type | Regression |
+| Target Variable | G3 |
 
 ### 5. Interactive Desktop Application
 
@@ -89,30 +91,30 @@ Developed using Tkinter, the application provides an interactive interface that 
 
 ## 🛠️ Tech Stack
 
-| Technology   | Purpose                                       |
-| ------------ | --------------------------------------------- |
-| Python       | Main programming language                     |
-| Tkinter      | Desktop GUI development                       |
-| Pandas       | Data manipulation and preprocessing           |
-| NumPy        | Numerical computations                        |
-| SciPy        | Statistical analysis                          |
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language |
+| Tkinter | Desktop GUI development |
+| Pandas | Data manipulation and preprocessing |
+| NumPy | Numerical computations |
+| SciPy | Statistical analysis |
 | Scikit-learn | Machine Learning and Random Forest Regression |
-| Matplotlib   | Data visualization                            |
-| Seaborn      | Statistical visualizations                    |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualizations |
 
 ## 📊 Data Processing Techniques
 
-| Technique              | Application                         |
-| ---------------------- | ----------------------------------- |
-| Data Integration       | Combining multiple datasets         |
-| Missing Value Handling | Improving data quality              |
-| Duplicate Removal      | Eliminating repeated records        |
-| IQR                    | Outlier detection and filtering     |
-| Encoding               | Transforming categorical features   |
-| Binning                | Grouping continuous values          |
-| Mean Smoothing         | Reducing noise in data              |
-| Statistical Analysis   | Exploring data distributions        |
-| Correlation Analysis   | Understanding feature relationships |
+| Technique | Application |
+|---|---|
+| Data Integration | Combining multiple datasets |
+| Missing Value Handling | Improving data quality |
+| Duplicate Removal | Eliminating repeated records |
+| IQR | Outlier detection and filtering |
+| Encoding | Transforming categorical features |
+| Binning | Grouping continuous values |
+| Mean Smoothing | Reducing noise in data |
+| Statistical Analysis | Exploring data distributions |
+| Correlation Analysis | Understanding feature relationships |
 
 ## 📈 Model Evaluation
 
@@ -122,59 +124,63 @@ The application also provides visual representations of model evaluation results
 
 ## 🖥️ Application Screenshots
 
-<!-- Add actual screenshots of your application -->
+### 1. Main Application Interface
 
-### Main Interface
+The desktop application provides an interactive environment for exploring student data and accessing the available analysis features.
 
-![Main Interface](images/dashboard.png)
+![Main Interface](main-interface.jpeg)
 
-### Statistical Analysis & Visualization
+### 2. Correlation Analysis
 
-![Data Visualization](images/visualization.png)
+A correlation heatmap used to explore relationships between dataset features and understand their associations with student academic performance.
 
-### Student Performance Prediction
+![Correlation Heatmap](correlation-heatmap.jpeg)
 
-![Prediction Interface](images/prediction.png)
+### 3. Random Forest Model Evaluation
+
+Visualization of the predictive model's evaluation results.
+
+![Model Evaluation](model-evaluation.jpeg)
 
 ## 📁 Project Structure
 
 ```text
-Student-Performance-Prediction/
+EduPredict-ML/
 │
-├── Dataset/
-│   ├── student-fra.csv
-│   └── student-can.csv
+├── Correlation Heatmap.jpeg
+├── Main Interface.jpeg
+├── Model Evaluation.jpeg
 │
-├── images/
-│   ├── dashboard.png
-│   ├── visualization.png
-│   └── prediction.png
-│
+├── README.md
 ├── main.py
-├── requirements.txt
-└── README.md
+├── gui.py
+├── model.py
+├── data_preprocessing.py
+│
+├── student-can.csv
+└── student-fra.csv
 ```
-
-_Note: Update the file names and folder structure according to the actual project implementation._
 
 ## 🚀 Installation & Usage
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Student-Performance-Prediction.git
+git clone https://github.com/IbrahimElsayedShaaban/Student-Performance-Prediction.git
 ```
 
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd Student-Performance-Prediction
+cd Student-Performance-Prediction/EduPredict-ML
 ```
 
 ### 3. Install Dependencies
 
+Install the required Python libraries:
+
 ```bash
-pip install -r requirements.txt
+pip install pandas numpy scipy scikit-learn matplotlib seaborn
 ```
 
 ### 4. Run the Application
@@ -183,15 +189,13 @@ pip install -r requirements.txt
 python main.py
 ```
 
-_Replace `main.py` with the actual application entry-point filename if different._
-
 ## 💡 Project Outcomes
 
-This project demonstrates the practical application of Data Science and Machine Learning techniques in educational analytics.
+EduPredict-ML demonstrates the practical application of Data Science and Machine Learning techniques in educational analytics.
 
 By combining data preprocessing, statistical analysis, visualization, and Random Forest Regression, the application transforms raw student data into meaningful insights and predictive results.
 
-It provides an interactive environment for exploring academic performance patterns and predicting students' final grades.
+The project provides an interactive environment for exploring academic performance patterns and predicting students' final grades.
 
 ## 👨‍💻 Author
 
