@@ -127,9 +127,7 @@ The application also provides visual representations of model evaluation results
 ### 1. Main Application Interface
 
 The desktop application provides an interactive environment for exploring student data and accessing the available analysis features.
-
-EduPredict-ML/Main Interface.jpeg
-
+https://github.com/IbrahimElsayedShaaban/Student-Performance-Prediction/blob/aa2149c616bec67bf5d217cc6ded176e5e4fbfe9/EduPredict-ML/Main%20Interface.jpeg
 ### 2. Correlation Analysis
 
 A correlation heatmap used to explore relationships between dataset features and understand their associations with student academic performance.
