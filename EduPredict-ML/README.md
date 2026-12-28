@@ -128,7 +128,7 @@ The application also provides visual representations of model evaluation results
 
 The desktop application provides an interactive environment for exploring student data and accessing the available analysis features.
 
-![Main Interface](main-interface.jpeg)
+EduPredict-ML/Main Interface.jpeg
 
 ### 2. Correlation Analysis
 
